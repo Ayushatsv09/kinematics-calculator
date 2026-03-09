@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinematics Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚙️ Equations of Motion</h1>
+      <p>Fill in the variables to calculate the result.</p>
+    </header>
+
+    <!-- EQUATION 1 -->
+    <div class="card">
+      <h2>1st Equation: Velocity-Time</h2>
+      <div class="equation-text">v = u + at</div>
+      <p class="desc">Find Final Velocity (v)</p>
+      <div class="inputs">
+        <label>Initial Velocity (u): <input type="number" id="eq1-u" placeholder="m/s"></label>
+        <label>Acceleration (a): <input type="number" id="eq1-a" placeholder="m/s²"></label>
+        <label>Time (t): <input type="number" id="eq1-t" placeholder="s"></label>
+      </div>
+      <button onclick="calculateEq1()">Calculate v</button>
+      <div class="result" id="res1">Result will appear here</div>
+    </div>
+
+    <!-- EQUATION 2 -->
+    <div class="card">
+      <h2>2nd Equation: Position-Time</h2>
+      <div class="equation-text">s = ut + ½at²</div>
+      <p class="desc">Find Displacement (s)</p>
+      <div class="inputs">
+        <label>Initial Velocity (u): <input type="number" id="eq2-u" placeholder="m/s"></label>
+        <label>Time (t): <input type="number" id="eq2-t" placeholder="s"></label>
+        <label>Acceleration (a): <input type="number" id="eq2-a" placeholder="m/s²"></label>
+      </div>
+      <button onclick="calculateEq2()">Calculate s</button>
+      <div class="result" id="res2">Result will appear here</div>
+    </div>
+
+    <!-- EQUATION 3 -->
+    <div class="card">
+      <h2>3rd Equation: Position-Velocity</h2>
+      <div class="equation-text">v² = u² + 2as</div>
+      <p class="desc">Find Final Velocity (v)</p>
+      <div class="inputs">
+        <label>Initial Velocity (u): <input type="number" id="eq3-u" placeholder="m/s"></label>
+        <label>Acceleration (a): <input type="number" id="eq3-a" placeholder="m/s²"></label>
+        <label>Displacement (s): <input type="number" id="eq3-s" placeholder="m"></label>
+      </div>
+      <button onclick="calculateEq3()">Calculate v</button>
+      <div class="result" id="res3">Result will appear here</div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
